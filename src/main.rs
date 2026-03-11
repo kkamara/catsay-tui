@@ -77,13 +77,6 @@ fn result_step(siv: &mut Cursive, options: &CatsayOptions) {
 fn main() {
     let mut siv = cursive::default();
 
-    let cat_text = "Meow!
-\\
- \\
-   /\\_/\\
-  ( o o )
-  =( I )=";
-
     input_step(&mut siv);
 
     // Listen to Key::Esc and quit
